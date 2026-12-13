@@ -1,8 +1,12 @@
-# ¡Hola! Soy Julián Esteban Grajales Vergara 👋
-### Full-Stack & Data Developer | AI & Crypto Analytics
+Hola soy Julián Esteban Grajales Vergara 👋 Desarrollador junior de software Full-Stack e IA | Python · FastAPI · Angular · RAG & AI Systems Desarrollador Full-Stack & AI con sede en Medellín, Colombia, enfocado en crear aplicaciones prácticas de extremo a extremo donde las API de backend escalables, la búsqueda vectorial y las interfaces de frontend limpias trabajan juntas. Experiencia en Python, FastAPI, Django, Angular, PostgreSQL, Docker y AWS.
 
-Desarrollador Full-Stack enfocado en construir sistemas prácticos donde las APIs, los modelos de Machine Learning y la experiencia de usuario (UX) trabajan juntos. Experiencia en el desarrollo de plataformas end-to-end, servicios backend avanzados, pipelines de datos y herramientas de Inteligencia Artificial aplicadas al negocio. 🚀
 
+Hi, I'm Julián Esteban Grajales Vergara 👋
+
+
+Junior Full-Stack & AI Software Developer | Python · FastAPI · Angular · RAG & AI Systems
+
+Full-Stack & AI Developer based in Medellín, Colombia, focused on building practical end-to-end applications where scalable backend APIs, vector search, and clean frontend interfaces work together. Experienced in Python, FastAPI, Django, Angular, PostgreSQL, Docker, and AWS.
 ---
 
 ### 🛠️ Mi Stack Técnico Principal
